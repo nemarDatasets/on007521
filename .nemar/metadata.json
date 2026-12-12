@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The effect of hunger and state preferences on the neural processing of food images",
-  "description": "Human EEG recordings from 23 participants examining how hunger and food preferences influence neural processing of food images. Participants completed a letter task, in which food and non-food images were task-irrelevant, and a calorie categorisation task, in which they judged whether each food image was higher or lower in calories than bread. The dataset allows comparison of attended and unattended food processing.",
-  "methods_description": "EEG was recorded from 23 participants during a session of about 1 hour. In the letter task, participants viewed rapid streams of overlaid food/non-food images and letters and pressed a button for vowels while ignoring the images. In the calorie categorisation task, participants classified each food image as higher or lower in calories than bread.",
+  "description": "This dataset contains human electroencephalography (EEG) recordings from 23 participants examining how hunger and state preferences affect the neural processing of food images. Participants completed a letter task, in which food and non-food images were task-irrelevant, and a calorie categorisation task, in which they actively judged each food image. The data support analyses of how attention and task demands shape neural responses to food stimuli.",
+  "methods_description": "EEG was recorded from 23 participants during a one-hour session. In the letter task, participants viewed rapid streams of overlaid food/non-food images and letters and pressed a button for vowels while ignoring the images. In the calorie categorisation task, participants classified each food image as higher or lower in calories than bread by button press.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -34,10 +34,12 @@
       "term": "EEG"
     },
     {
-      "term": "hunger"
+      "term": "food images"
     },
     {
-      "term": "food images"
+      "term": "Hunger",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D006815"
     },
     {
       "term": "visual perception"
@@ -94,10 +96,11 @@
     ".eeg",
     ".json",
     ".mat",
+    ".md",
     ".tsv",
-    ".txt",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "359e2c931ad1e6ab34e79c339ce93ee4720c714e9bcec3849dc8d7b550a1ae91"
+  "source_hash": "d5b167acb82c094359a62bf0c94881b2756574791f56829070d5417af5fdeb83"
 }
