@@ -13,12 +13,13 @@
     "ARC DP200101787 (TAC)"
   ],
   "HowToAcknowledge": "Moerel, D., Chenh, C., Bowman, S. A., & Carlson, T. A. (2025). The effect of hunger and state preferences on the neural processing of food images. bioRxiv, 2025-09.",
-  "DatasetDOI": "doi:10.18112/openneuro.ds007521.v1.0.1",
+  "DatasetDOI": "10.82901/nemar.on007521",
   "SourceDatasets": [
     {
       "DOI": "doi:10.18112/openneuro.ds007521.v1.0.1",
       "URL": "https://openneuro.org/datasets/ds007521/versions/1.0.1",
       "Version": "1.0.1"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
